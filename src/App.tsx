@@ -216,9 +216,11 @@ function App() {
                 {project.title}
               </h3>
 
-              <p className="mt-1 text-sm text-stone-400">
-                {project.subtitle}
-              </p>
+              {project.subtitle && (
+                <p className="mt-1 text-sm text-stone-400">
+                  {project.subtitle}
+                </p>
+              )}
 
               <p className="mt-4 text-sm leading-6 text-stone-500">
                 {project.description}
